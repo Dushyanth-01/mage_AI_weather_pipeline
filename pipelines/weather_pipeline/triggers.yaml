@@ -1,0 +1,14 @@
+triggers:
+- description: null
+  envs: []
+  last_enabled_at: 2025-10-24 11:17:49.830473
+  name: Weather_API
+  pipeline_uuid: weather_pipeline
+  schedule_interval: 30 16 * * *
+  schedule_type: time
+  settings: null
+  sla: null
+  start_time: 2025-10-24 10:00:00
+  status: active
+  token: 01df05f3e05e44b9a8a105a7cd856259
+  variables: {}

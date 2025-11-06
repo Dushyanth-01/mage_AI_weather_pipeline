@@ -1,0 +1,10 @@
+version: 0.1.1
+default:
+  # PostgresSQL
+  POSTGRES_CONNECT_TIMEOUT: 10
+  POSTGRES_DBNAME: weather_data
+  POSTGRES_SCHEMA: public # Optional
+  POSTGRES_USER: postgres
+  POSTGRES_PASSWORD: 2001
+  POSTGRES_HOST: host.docker.internal
+  POSTGRES_PORT: 5432
